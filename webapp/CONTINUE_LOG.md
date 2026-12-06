@@ -1737,6 +1737,11 @@
 
 Patched only the dependencies named in current GitHub alerts; existing quality and security gates remain required. Full validation results are recorded in the security PR. No database, deployment or feature changes.
 
+## 2026-12-06 cross-spawn security follow-up
+
+- Updated the webapp lockfile to cross-spawn 7.1.2 within the existing dependency range. The production audit still gates merges.
+- Reviewed EX-001 and EX-002 for the optional Teams integration. Both records are due for review on 2027-03-06. Microsoft sign-in continues to use its existing runtime configuration.
+
 ## 2026-12-06 — minimatch security update
 
 - Updated minimatch to `11.0.10` in the CLI and webapp lockfiles.
