@@ -22,6 +22,10 @@
 
 - Reconciled the diagnostic changes with current main; preserved both continuity histories. Fresh focused checks and GitHub validation are required before merge.
 
+## 2026-12-06 cross-spawn security follow-up
+
+- Updated the webapp lockfile to cross-spawn 7.1.2 within the existing dependency range. The production audit still gates merges.
+
 ## 2026-10-11 sharp security follow-up
 
 - Patched sharp to 0.35.5 and its bundled libvips packages for GHSA-wq5f-xc86-pv6w. No application changes or relaxed validation gates.
