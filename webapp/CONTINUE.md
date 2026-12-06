@@ -25,6 +25,7 @@
 ## 2026-12-06 cross-spawn security follow-up
 
 - Updated the webapp lockfile to cross-spawn 7.1.2 within the existing dependency range. The production audit still gates merges.
+- Reviewed EX-001 and EX-002 for the optional Teams integration. Both records are due for review on 2027-03-06. Microsoft sign-in continues to use its existing runtime configuration.
 
 ## 2026-10-11 sharp security follow-up
 
