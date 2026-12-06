@@ -1,5 +1,9 @@
 # Continue
 
+## 2026-12-06 — minimatch security update
+
+- Updated minimatch to `11.0.10` in the CLI and webapp lockfiles.
+
 ## 2026-10-14 PR68 alias target corrections
 
 - Alias resolution and readiness now both require a canonical target in the workspace model, including older CREATED mappings. Wish-only targets no longer clear review without projection.
