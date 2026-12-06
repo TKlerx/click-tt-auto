@@ -1736,3 +1736,7 @@
 ## Security dependency follow-up (2026-11-20)
 
 Patched only the dependencies named in current GitHub alerts; existing quality and security gates remain required. Full validation results are recorded in the security PR. No database, deployment or feature changes.
+
+## 2026-12-06 — minimatch security update
+
+- Updated minimatch to `11.0.10` in the CLI and webapp lockfiles.
