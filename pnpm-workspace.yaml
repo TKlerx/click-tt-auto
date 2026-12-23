@@ -3,6 +3,7 @@ minimumReleaseAge: 4320 # nosemgrep: package_managers.pnpm.pnpm-missing-minimum-
 allowBuilds:
   esbuild: true
 overrides:
+  parse5@>=7.0.0 <8.1.1: 8.1.1
   "semver@>=7.0.0 <7.8.6": 7.8.6
   "cross-spawn@7": 7.1.2
   "ws@8": 8.23.0
